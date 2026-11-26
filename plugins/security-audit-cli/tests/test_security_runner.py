@@ -170,3 +170,13 @@ class TestRunHelper:
         cmd, kwargs = calls[0]
         assert isinstance(cmd, list)
         assert kwargs.get("shell", False) is False
+
+def test_uuid_sha1_exemption_marquee(tmp_path):
+    """sha1 marque '# tk-audit: sha1-ok' -> ignore ; sha1 non marque -> toujours detecte."""
+    import typer
+    from security_runner import _run_uuid
+    (tmp_path / "ok.py").write_text("import hashlib\nk = hashlib.sha1(b'x').hexdigest()  # tk-audit: sha1-ok cle\n")
+    _run_uuid(tmp_path, strict=True)
+    (tmp_path / "bad.py").write_text("import hashlib\nk = hashlib.sha1(b'x').hexdigest()\n")
+    with pytest.raises(typer.Exit):
+        _run_uuid(tmp_path, strict=True)

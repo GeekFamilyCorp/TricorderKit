@@ -134,7 +134,8 @@ def _run_uuid(path: Path, strict: bool = True):
         if any(p == "outbox" or p.startswith(".quarantine") for p in rel_parts):
             continue
         for i, line in enumerate(py_file.read_text(errors="ignore").splitlines(), 1):
-            if sha1_pat.search(line):
+            # Exemption explicite et justifiee sur la ligne : '# tk-audit: sha1-ok <raison>' (sha1 non cryptographique).
+            if sha1_pat.search(line) and "tk-audit: sha1-ok" not in line:
                 findings.append((str(py_file), i, line.strip()))
     ok = len(findings) == 0
     _print_result("Aucun SHA-1 detecte" if ok else f"{len(findings)} SHA-1 detecte(s)", ok=ok)

@@ -291,7 +291,7 @@ def index_into_rag(normalized, qdrant, collection, ollama, model):
     for n in normalized:
         if n["fiabilite"] == "incomplet" or n["has_forbidden"]:
             continue
-        key = n["id_fiche"] or hashlib.sha1(n["title"].encode("utf-8")).hexdigest()
+        key = n["id_fiche"] or hashlib.sha1(n["title"].encode("utf-8")).hexdigest()  # tk-audit: sha1-ok : cle stable de fiche, non cryptographique (la changer casserait les cles du graphe)
         pts.append({"id": str(uuid.uuid5(uuid.NAMESPACE_URL, "veille:" + key)),
                     "vector": iv.embed(doc_text(n), ollama, model),
                     "payload": {"kind": "veille_fiche", "source_pipeline": "veille_rss",
