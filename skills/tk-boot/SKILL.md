@@ -1,3 +1,8 @@
+---
+name: tk-boot
+description: Démarrage de session TricorderKit (/tk:boot) : charge l'état, la mémoire, le contexte et le budget de tokens (BOOT_SUMMARY.md en chargement différé). À déclencher en début de chaque session Claude Code sur TricorderKit.
+---
+
 # Skill : /tk:boot — TricorderKit v0.8
 
 > Boot de session TricorderKit — charge état, mémoire, contexte et budget tokens.

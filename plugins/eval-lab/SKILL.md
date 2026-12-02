@@ -1,3 +1,8 @@
+---
+name: eval-lab
+description: Gardien de contrat et de non-régression des skills TricorderKit : valide la conformité à skill_output.schema.json v1.0.0, détecte les régressions silencieuses et compare aux baselines de référence. À utiliser avant ou après toute modification de skill.
+---
+
 # eval-lab — Skill Non-Régression & Validation Qualité
 > Version : 0.1.0 — 16/05/2026
 > Ancrage : TricorderKit v0.8 — Phase 5 active

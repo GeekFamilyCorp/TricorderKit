@@ -1,3 +1,8 @@
+---
+name: claude-code-router
+description: Pont entre Cowork et tk-orchestrator pour les tâches qui exigent l'exécution système (sous-processus, fichiers, Docker, npm) : « lance tk-orchestrator », « exécute une commande TricorderKit », « tk:dispatch », « délègue à Claude Code ». Prépare et route la commande via le protocole MCP workspace.
+---
+
 # SKILL : claude-code-router
 **Version** : 0.1.0
 **Trigger** : "lance tk-orchestrator", "exécute une commande TricorderKit", "router vers tk", "tk:dispatch", "délègue à Claude Code", "claude-code-router"

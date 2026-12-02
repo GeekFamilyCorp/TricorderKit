@@ -1,3 +1,8 @@
+---
+name: tk-orchestrator
+description: Orchestrateur principal TricorderKit : point d'entrée unique des commandes /tk:*, étape 0 avant les sélecteurs de skills et de CLI. Mots-clés : orchestrate, route, chain, sequence, pipeline, budget, token-optimize. Priorité absolue sur toute commande /tk:*.
+---
+
 # tk-orchestrator — Skill Orchestrateur Principal
 > Version : 0.2.0 — 15/05/2026  
 > Ancrage : TricorderKit v0.8 — Phase 4 active  

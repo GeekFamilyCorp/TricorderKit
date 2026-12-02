@@ -1,3 +1,8 @@
+---
+name: rtk
+description: Research TricorderKit : lance le pipeline deep-research-core (collecte, dédoublonnage, notation, export, indexation) depuis Cowork : /tk:research "<requête>", /rtk, « rtk ». Pour une recherche approfondie reproductible.
+---
+
 # Skill: rtk — Research TricorderKit
 
 > Version 0.1.0 — 2026-05-18

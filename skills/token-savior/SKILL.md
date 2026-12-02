@@ -1,3 +1,8 @@
+---
+name: token-savior
+description: Applique le protocole token-hygiene TricorderKit en session Cowork : « économise les tokens », « trop long », « budget tokens », « compresse ta réponse », « mode économe ». Détecte les dépassements, active une communication compressée et oriente vers model-router.
+---
+
 # SKILL : token-savior
 **Version** : 0.1.0 | **Alias** : token-hygiene (Cowork)
 **Trigger** : "économise les tokens", "trop long", "budget tokens", "compresse ta réponse", "mode économe", "token-savior"

@@ -1,3 +1,8 @@
+---
+name: docmancer
+description: Génère des notes Obsidian et des documents Markdown structurés à partir d'un sujet ou de données : /tk:docmancer, /tk:doc, « docmancer ». S'appuie sur obsidian-agent-layer pour les templates et la lecture/écriture du vault.
+---
+
 # Skill: docmancer — Document & Note Generator
 
 > Version 0.1.0 — 2026-05-18
